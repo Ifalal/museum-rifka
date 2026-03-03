@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museum Rifka</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bg-music" loop>
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" class="music-btn">🔇</button>
+
+<!-- HERO -->
+<section class="hero">
+<h1 class="main-title">MUSEUM RIFKA</h1>
+
+<div class="floating-photos">
+<img src="1.jpeg">
+<img src="2.jpeg">
+<img src="3.jpeg">
+<img src="4.jpeg">
+<img src="5.jpeg">
+</div>
+</section>
+
+<!-- STORY -->
+<section class="story">
+<h2>PENILAIAN FOTO</h2>
+<p class="credit">Menurut Ifal</p>
+
+<div class="story-item">
+<img src="6.jpeg">
+<div class="text">
+<h3>foto ini </h3>
+<p>Gatau ini foto aura sigma keluar banget haha mantap mantap</p>
+</div>
+</div>
+
+<div class="story-item reverse">
+<img src="7.jpeg">
+<div class="text">
+<h3>foto ini</h3>
+<p>ini mah rifka sd tapi jujur sih imutt banget ahaha</p>
+</div>
+</div>
+
+<div class="story-item">
+<img src="8.jpeg">
+<div class="text">
+<h3>Foto ini </h3>
+<p>kasian banget nih bocil dulu kesilauan tapii lucuu sih gemash</p>
+</div>
+</div>
+
+<div class="story-item reverse">
+<img src="9.jpeg">
+<div class="text">
+<h3>Foto ini</h3>
+<p>Siappp bu ustadzah kalemm banegtt sih fotonya kalo di liat tu tenang gituu.</p>
+</div>
+</div>
+
+<div class="story-item">
+<img src="10.jpeg">
+<div class="text">
+<h3>FOTO INI</h3>
+<p>Jujur sihh cantik bangett inimahh kelass bocil sd sejak ituuu</p>
+</div>
+</div>
+
+</section>
+
+<!-- MUSEUM SLIDER -->
+<section class="museum">
+<h2>Gallery Masterpiece</h2>
+
+<div class="slider">
+
+<div class="cards">
+<img src="11.jpeg" class="card left">
+<img src="12.jpeg" class="card active">
+<img src="13.jpeg" class="card right">
+</div>
+
+<div class="controls">
+<button onclick="prev()">PREV</button>
+<button onclick="next()">NEXT</button>
+</div>
+
+<p id="caption">Memory #1</p>
+
+</div>
+</section>
+
+<!-- TREASURE -->
+<section class="treasure">
+<h2>Hidden Treasure</h2>
+
+<div class="chest" onclick="openChest()">
+<div class="lid"></div>
+<div class="lock"></div>
+</div>
+
+<div class="treasure-photos" id="treasurePhotos">
+<img src="14.jpeg">
+<img src="15.jpeg">
+</div>
+
+</section>
+
+<!-- LETTER -->
+<section class="letter">
+<h2>Secret Letter</h2>
+<button class="open-btn" onclick="openPopup()">Buka Surat</button>
+</section>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-content">
+<span class="close-popup" onclick="closePopup()">✖</span>
+<h3>Untuk Rifka</h3>
+<p>
+Semua kenangan ini akan selalu jadi masterpiece dalam hidup ini.
+jujur ini khansa yang aku kenall yang aku kangenin banget. 
+semoga kamu selalu bahagia dan aku kangen kamu terusss.
+</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
